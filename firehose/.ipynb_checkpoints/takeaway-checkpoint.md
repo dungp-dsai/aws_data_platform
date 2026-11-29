@@ -1,0 +1,3 @@
+- We can easily write a consumer to ingest from kinesis stream. But then we need to maintain the consumer in terms of dependencies, scaling.
+- We can easily write the consumer to write data from stream to destination. But how do we handle the situation where we want to wait and move in bulk (to optimize the query tool to destination like Athena). Otherwise, there will be lots of small file. In order to wait + move in batch --> need to implement the buffer --> why not use the Firehose to reduce the implementation cost
+- Implement the consumer (if we don't use Lambda), we won't leverage the pay as you use of serverless option. Firehose gives us the pay as use option  
